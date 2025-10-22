@@ -28,9 +28,11 @@ Choose your path based on what you need:
 - Technology stack details
 
 ### 🧪 **I want to test the API**
-→ Read **[API_TESTING.md](API_TESTING.md)**
+→ Read **[API_TESTING.md](API_TESTING.md)** - For manual API testing
+→ Read **[TEST_GUIDE.md](TEST_GUIDE.md)** - For unit tests (43 tests included!)
 - Step-by-step testing guide
 - cURL examples for every endpoint
+- Unit test suite with JUnit & Mockito
 - Error case testing
 - User isolation verification
 - Automated test scripts
@@ -124,13 +126,14 @@ curl -X POST http://localhost:7070/api/auth/login \
 
 ## 📁 Project Files
 
-### Documentation (6 files)
+### Documentation (7 files)
 | File | Purpose | When to Read |
 |------|---------|--------------|
 | **START_HERE.md** | You are here! | First |
 | **QUICK_START.md** | Fast setup & reference | Want quick start |
 | **README.md** | Complete documentation | Need full details |
-| **API_TESTING.md** | Testing guide | Ready to test |
+| **API_TESTING.md** | Manual API testing guide | Ready to test with cURL |
+| **TEST_GUIDE.md** | Unit test guide (43 tests) | Want to run/write tests |
 | **DEPLOYMENT_GUIDE.md** | Deploy to production | Ready to deploy |
 | **PROJECT_SUMMARY.md** | Technical overview | Want architecture details |
 | **IMPLEMENTATION_COMPLETE.md** | What was built | Want complete checklist |
@@ -282,7 +285,8 @@ A: Yes! Follow DEPLOYMENT_GUIDE.md for production setup recommendations.
 ## 🏆 Project Stats
 
 - **19** Java source files
-- **7** documentation files
+- **7** Test files with **43 unit tests**
+- **8** documentation files
 - **7** API endpoints (2 public, 5 secured)
 - **2** database tables with relationships
 - **4** security components

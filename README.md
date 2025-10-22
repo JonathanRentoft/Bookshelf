@@ -54,7 +54,13 @@ The tables will be created automatically by Hibernate on first run.
 mvn clean package
 ```
 
-3. Run the application:
+3. Run tests (optional):
+```bash
+mvn test
+```
+See [TEST_GUIDE.md](TEST_GUIDE.md) for details about the 43 unit tests included.
+
+4. Run the application:
 ```bash
 java -jar target/app.jar
 ```
